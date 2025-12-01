@@ -1,0 +1,11 @@
+{
+  "products": [
+    { "id": 1, "name": "Guantes de látex - Caja x100", "stock": 120, "minStock": 20, "expiry": "2026-03-01" },
+    { "id": 2, "name": "Jeringas 5ml - Unidad x50", "stock": 45, "minStock": 30, "expiry": "2025-12-01" }
+  ],
+  "movements": [
+    { "id": 1, "type": "entrada", "productId": 1, "qty": 100, "user": "Juan Pérez", "date": "2025-11-29T12:00:00Z" }
+  ],
+  "providers": [],
+  "users": []
+}

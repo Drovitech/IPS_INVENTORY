@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Extend some utilities */
+:root{
+  --primary: #0b5fff;
+  --light-gray: #f5f7fb;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: "Open Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--light-gray);
+}
+
+/* small helper */
+.bg-lightGray { background-color: var(--light-gray); }
+.text-primary { color: var(--primary); }
+.bg-primary { background-color: var(--primary); }
